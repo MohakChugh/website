@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>LSHBloom, Audited: The Bloom Filters Are Fine, but Summing MinHash Values Into Band Keys Flags 15% of Unrelated Documents at 1M Docs</title>
+      <link>https://mohakchugh.is-a.dev/blog/lshbloom-minhash-band-sum-collisions-bloom-dedup-audit</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LSHBloom replaces the MinHashLSH band index with one Bloom filter per band. The paper reports 18× less disk and 12× more throughput on peS2o. I re-derived the sizing and it checks out: 591 GB for 10B documents at a 1e-10 false-positive budget. The weak point is one step earlier. Before a band goes into its Bloom filter, it is reduced to one integer by summing its MinHash values, on the reasoning that a sum of universal hashes collides with probability 1/N. MinHash values are minima, though, not uniform hashes. Their sums fall in a narrow Gamma-shaped range, and unrelated documents with 1,000 shingles collide 81× more often than the bound says. In a datasketch-exact emulation, the summed key flags 0.74% of new, unrelated documents against a 50k index, 15% against 1M, and a projected 99.9% at peS2o's 39M. Giving each position its own random multiplier fixes it.</description>
+    </item>
+    <item>
       <title>Exact BPE in Linear Time, Audited: Pair Compatibility Holds on cl100k, 97% of Token Pairs Are Compatible (Not 5%), and Each Position Is Scanned At Most Once</title>
       <link>https://mohakchugh.is-a.dev/blog/exact-bpe-linear-time-backtracking-pair-compatibility-cl100k-audit</link>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
