@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>QK-Clip, Audited: Kimi K2's Logit Cap Lags One Step Behind, α = 0.5 Is Load-Bearing Under Muon, and Weight Decay Does the Deactivating</title>
+      <link>https://mohakchugh.is-a.dev/blog/qk-clip-muonclip-stale-gamma-overshoot-alpha-collapse-weight-decay-audit</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Kimi K2 trained a 1T-parameter MoE on 15.5T tokens with Muon and no loss spikes. The fix it credits is QK-Clip: after each step, rescale a head's W_q and W_k by √(τ/S_max) whenever that head's max attention logit S_max goes over τ = 100. I rebuilt it in numpy. The MLA split checks out: scaling the shared-key path's head-specific rotary query by γ (not √γ) is exactly what makes the logit shrink by γ. Three things the report doesn't say: γ is computed from the logit before the update, so the cap holds at τ·(1 + η·s·(1/σ_q + 1/σ_k)), not τ (20.68 vs 20 in my toy, matching the formula to 0.1%). The 'typically 0.5' split is not cosmetic, because putting all the clipping on W_q under Muon collapses W_q 27× and overshoots τ by 54%. And in my runs the clip only switched itself off when weight decay was on.</description>
+    </item>
+    <item>
       <title>LSHBloom, Audited: The Bloom Filters Are Fine, but Summing MinHash Values Into Band Keys Flags 15% of Unrelated Documents at 1M Docs</title>
       <link>https://mohakchugh.is-a.dev/blog/lshbloom-minhash-band-sum-collisions-bloom-dedup-audit</link>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
