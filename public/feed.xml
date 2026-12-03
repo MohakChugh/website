@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>GPTQ Is Babai's Nearest Plane, Audited: Bit-Identical Integers, the 1/12 Error Law Holds, Clipping Breaks the Bound at 9% Overflow, and Min-Pivot Ties a 1998 MIMO Ordering</title>
+      <link>https://mohakchugh.is-a.dev/blog/gptq-babai-nearest-plane-lattice-error-bound-ordering-audit</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>An ICLR 2026 paper proves that GPTQ, run back-to-front, is exactly Babai's nearest-plane algorithm on the lattice spanned by the layer's activations. That gives GPTQ its first worst-case error bound: a quarter of the scale-weighted trace of D, the diagonal of the Hessian's LDL factor. I rebuilt both algorithms in numpy. The integers match on all 16,384 weights. The paper's 'one third of worst case' average holds to 2%, and it gives a closed form nobody states: GPTQ's error over RTN's is tr(D)/tr(H) (0.475 measured vs 0.473 predicted). Once clipping is on, the bound fails on 61% of channels at 8.8% overflow. The proposed min-pivot order is within 0.04% of brute-force optimal at c = 8, and V-BLAST, a MIMO detection order from 1998, ties it to four digits.</description>
+    </item>
+    <item>
       <title>QK-Clip, Audited: Kimi K2's Logit Cap Lags One Step Behind, α = 0.5 Is Load-Bearing Under Muon, and Weight Decay Does the Deactivating</title>
       <link>https://mohakchugh.is-a.dev/blog/qk-clip-muonclip-stale-gamma-overshoot-alpha-collapse-weight-decay-audit</link>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
