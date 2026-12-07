@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Block Verification for Speculative Decoding, Audited: Lossless to 1e-16, the Appendix Code Never Accepts a Full Draft, and the Speedup Is a Queue Whose Decay Rate Is the Chernoff Coefficient</title>
+      <link>https://mohakchugh.is-a.dev/blog/block-verification-speculative-decoding-lindley-queue-chernoff-rate-audit</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Block verification (ICLR 2025) verifies a speculative draft jointly and is provably optimal among lossless verifiers. Exact enumeration confirms it is lossless to 2e-16. The appendix code, as printed, loops γ times instead of γ+1, never accepts the full draft (0.25–0.38 TV from the target), and NaNs when the two models agree. Underneath is a structure the paper does not mention: the acceptance weight is a Lindley queue, so deep-draft acceptance decays at the Chernoff coefficient, not 1 − TV (0.9431 fitted vs 0.9428 predicted). At the paper's own token-verification curve, the γ = 8 gain can be anywhere from 0.1% to 23%.</description>
+    </item>
+    <item>
       <title>GPTQ Is Babai's Nearest Plane, Audited: Bit-Identical Integers, the 1/12 Error Law Holds, Clipping Breaks the Bound at 9% Overflow, and Min-Pivot Ties a 1998 MIMO Ordering</title>
       <link>https://mohakchugh.is-a.dev/blog/gptq-babai-nearest-plane-lattice-error-bound-ordering-audit</link>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
