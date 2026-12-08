@@ -13,6 +13,12 @@
       <description>Block verification (ICLR 2025) verifies a speculative draft jointly and is provably optimal among lossless verifiers. Exact enumeration confirms it is lossless to 2e-16. The appendix code, as printed, loops γ times instead of γ+1, never accepts the full draft (0.25–0.38 TV from the target), and NaNs when the two models agree. Underneath is a structure the paper does not mention: the acceptance weight is a Lindley queue, so deep-draft acceptance decays at the Chernoff coefficient, not 1 − TV (0.9431 fitted vs 0.9428 predicted). At the paper's own token-verification curve, the γ = 8 gain can be anywhere from 0.1% to 23%.</description>
     </item>
     <item>
+      <title>Pcodec, Audited: Binning Lands 0.04 Bits From Entropy, Float Normals Have 44 Monotone Pieces Not 4, and Multiply-Instead-of-Divide Costs FloatMult 0.57 Bits</title>
+      <link>https://mohakchugh.is-a.dev/blog/pcodec-binning-numerical-compression-sawtooth-latents-floatmult-residual-audit</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Pcodec compresses numeric columns by binning: histogram bins coded with tANS, plus raw offsets inside each bin. I measured pco 1.1.0 against exact entropies. On millisecond timestamps it lands 0.036 bits/number above entropy, exactly the cost of rounding an 11-bit offset up. The paper says float normals have s = 4 monotone pieces. In latent space they have about 44, which makes Theorem 1 vacuous (25 bits of slack), yet Pco is still 0.096 bits from optimal. About 97% of the theorem's idealized excess sits in one bin: the tail. On cent prices, 92% of Pco's 0.62-bit gap is a ULP correction latent that would not exist if the decoder divided instead of multiplied.</description>
+    </item>
+    <item>
       <title>GPTQ Is Babai's Nearest Plane, Audited: Bit-Identical Integers, the 1/12 Error Law Holds, Clipping Breaks the Bound at 9% Overflow, and Min-Pivot Ties a 1998 MIMO Ordering</title>
       <link>https://mohakchugh.is-a.dev/blog/gptq-babai-nearest-plane-lattice-error-bound-ordering-audit</link>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
