@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>ADOPT, Audited: The Any-β2 Adam Fix Works, but the Shipped t^(1/4) Clip Brings β2 Back With a Burn-in of k² to k⁴ Steps</title>
+      <link>https://mohakchugh.is-a.dev/blog/adopt-optimizer-any-beta2-clipped-default-burn-in-zero-init-audit</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ADOPT (NeurIPS 2024) fixes Adam's non-convergence for any β2 with two changes: normalize by the previous second moment, then apply momentum. On the paper's own toy problem I reproduced it: unclipped ADOPT heads to the optimum at every β2, while Adam sits at the wrong boundary. The official PyTorch optimizer ships a different algorithm by default, a clipped variant with c_t = t^(1/4). Clipping an unbiased heavy-tailed gradient biases it. On the k=50 toy the drift points the wrong way until t ≈ c*⁴ steps, which is 2,165 at β2=0.9999 and 5.6 million at β2=0.1. After 100k steps the default is still pinned at θ = +0.999. The clip is not optional either: behind a zero-initialized output layer it fires on 55–59% of coordinates for the first 300 steps.</description>
+    </item>
+    <item>
       <title>Block Verification for Speculative Decoding, Audited: Lossless to 1e-16, the Appendix Code Never Accepts a Full Draft, and the Speedup Is a Queue Whose Decay Rate Is the Chernoff Coefficient</title>
       <link>https://mohakchugh.is-a.dev/blog/block-verification-speculative-decoding-lindley-queue-chernoff-rate-audit</link>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
