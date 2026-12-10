@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Forgetting Attention's Free Sparsity, Audited: The Printed Boundary Search Skips the Diagonal, Block Granularity Caps Local Heads at 94–98%, and a Ratio Bound Removes Another 15–25% of Kept FLOPs</title>
+      <link>https://mohakchugh.is-a.dev/blog/forgetting-transformer-adaptive-computation-pruning-boundary-search-ratio-bound-audit</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Forgetting Transformer (ICLR 2025) adds a scalar forget gate to softmax attention. Adaptive Computation Pruning (COLM 2025) uses the resulting decay to skip about 70% of attention FLOPs while guaranteeing that the skipped attention mass stays below e^-10. I checked the proof, transcribed the pseudocode, and compared it with the Triton kernel. The proof holds. The printed Algorithm 1 is wrong on 2,000 of 2,000 random inputs: it skips each row's boundary block, including the diagonal. The shipped kernel is correct. Block tiling caps a head that forgets instantly at 93.9% savings at 4k and 98.4% at 16k. A bound that compares pruned decay mass with kept decay mass, instead of using a log L union bound, is just as provably safe and cuts another 15–25% of the FLOPs ACP keeps on mid-decay heads. The fp32 cumsum that every tile subtracts from loses 0.06–0.23 nats at 128k context.</description>
+    </item>
+    <item>
       <title>ADOPT, Audited: The Any-β2 Adam Fix Works, but the Shipped t^(1/4) Clip Brings β2 Back With a Burn-in of k² to k⁴ Steps</title>
       <link>https://mohakchugh.is-a.dev/blog/adopt-optimizer-any-beta2-clipped-default-burn-in-zero-init-audit</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
