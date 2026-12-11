@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Cautious Optimizers, Audited: The Sign Mask Keeps 64% of Coordinates by Construction, the 2D Toy Win Is Axis-Aligned and Transient, and the Real Gain Survives LR Tuning on a Transformer but Not on a Noisy Quadratic</title>
+      <link>https://mohakchugh.is-a.dev/blog/cautious-optimizers-sign-mask-density-floor-lr-rescale-axis-aligned-toy-audit</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cautious Optimizers (ICLR 2026) modify AdamW with one line: zero every coordinate whose update sign disagrees with the current gradient, then rescale what remains. In the noise-dominated regime the mask keeps 1/2 + arcsin(√(1−β1²))/π of the coordinates: 64.4% at β1 = 0.9, measured at 63–66% in training. Every 'same hyperparameters' comparison is therefore also a comparison at about 1.55× the step size. Two of the paper's three normalizations break its own sufficient condition. The 2D toy advantage comes from a short fitting window and from axes that line up with the Hessian's eigenvectors. Measured asymptotically, the gap is 0.340 vs 0.347; rotating the problem by π/8 reverses it, and a 2015 gradient-restart rule converges almost twice as fast. With the learning rate swept for both optimizers, C-AdamW loses on a noisy quadratic at every batch size. On a small char-level transformer it wins by 0.052 nats, and a random mask with the same keep rate and rescale does not.</description>
+    </item>
+    <item>
       <title>Forgetting Attention's Free Sparsity, Audited: The Printed Boundary Search Skips the Diagonal, Block Granularity Caps Local Heads at 94–98%, and a Ratio Bound Removes Another 15–25% of Kept FLOPs</title>
       <link>https://mohakchugh.is-a.dev/blog/forgetting-transformer-adaptive-computation-pruning-boundary-search-ratio-bound-audit</link>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
