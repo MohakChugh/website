@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Sigmoid Attention, Audited: b = −log n Normalizes Nothing Under a Causal Mask, Hybrid-Norm Does the Real Work, and the 1.25× LLM Speedup Is Out of FlashSigmoid's Reach</title>
+      <link>https://mohakchugh.is-a.dev/blog/sigmoid-attention-log-n-bias-causal-row-mass-hybrid-norm-flashsigmoid-audit</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Apple's sigmoid attention swaps the row softmax for an elementwise sigmoid with bias b = −log n, and it ships FlashSigmoid, a kernel 17% faster than FlashAttention-2. I checked the bias math, the reference kernel, and the speedup arithmetic, and trained small causal LMs. The bias gives row mass e^(s²/2), not 1. The shipped kernel takes one scalar bias, so under a causal mask row i sums to roughly i/n. With the paper's ALiBi, heads start at 0.0004–0.06 total mass. In training, fixing the key count per row recovers only 24% of the loss gap to softmax, while hybrid-norm recovers 65%, matching the paper's own table where the bias hurts once hybrid-norm is on. The 1.25× LLM step speedup was measured against JAX attention without FlashAttention. FlashSigmoid's own training kernel gain caps end-to-end speedup at 1.104× even if attention were the whole step. And the tanh-based sigmoid cancels catastrophically at exactly the operating point the bias selects.</description>
+    </item>
+    <item>
       <title>Cautious Optimizers, Audited: The Sign Mask Keeps 64% of Coordinates by Construction, the 2D Toy Win Is Axis-Aligned and Transient, and the Real Gain Survives LR Tuning on a Transformer but Not on a Noisy Quadratic</title>
       <link>https://mohakchugh.is-a.dev/blog/cautious-optimizers-sign-mask-density-floor-lr-rescale-axis-aligned-toy-audit</link>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
