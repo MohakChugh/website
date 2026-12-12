@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>MoBA, Audited: a Mean-Pooled Gate Needs L·m ≥ √B, the Stated Sparsity Ignores the Causal Triangle, and 16× Beats Its Own FLOP Ceiling</title>
+      <link>https://mohakchugh.is-a.dev/blog/moba-mixture-of-block-attention-mean-pool-gate-sqrt-b-causal-sparsity-audit</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Moonshot's MoBA routes each query to its top-k key blocks by scoring the query against each block's mean key. I checked the sparsity arithmetic, derived and simulated the gate's recall, and read the reference code. The quoted 81.25% and 95.31% sparsities divide by N, not by causal attention's N/2, so the real figures are 71.1% and 91.2–92.3%. The paper also calls the 8K setting both 81.25% and 75% sparse in one paragraph. Mean pooling shrinks a needle's z-score by √B: a token that stands out by 5σ selects its block 5% of the time at B=512, about chance. The block is found only when L·m/√B ≳ 3, which explains the fine-granularity ablation without the MoE analogy. Because the gate pools post-RoPE keys, a shared key mean of only 25% of the noise norm cuts recall from 98% to 22%. And the 16× speedup at 10M tokens exceeds the 13.0× causal-FLOP ceiling.</description>
+    </item>
+    <item>
       <title>Sigmoid Attention, Audited: b = −log n Normalizes Nothing Under a Causal Mask, Hybrid-Norm Does the Real Work, and the 1.25× LLM Speedup Is Out of FlashSigmoid's Reach</title>
       <link>https://mohakchugh.is-a.dev/blog/sigmoid-attention-log-n-bias-causal-row-mass-hybrid-norm-flashsigmoid-audit</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
