@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Polar Express, Audited: Minimax Muon Polynomials Equioscillate 241 Times, the Super-Exponential Bound Is Vacuous at T=5, and the 0.236 Stability Floor Holds Only at Step 1</title>
+      <link>https://mohakchugh.is-a.dev/blog/polar-express-minimax-muon-polynomials-equioscillation-vacuous-bound-stability-floor-audit</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Polar Express replaces Muon's hand-tuned Newton–Schulz quintic with a greedy sequence of minimax-optimal odd polynomials. I regenerated its coefficients (matching to 5e-9), then checked the error arithmetic. At the five iterations used for training, the worst-case singular value error is 0.113 for the optimal sequence and 0.160 for the stabilized one that ships. The super-exponential bound of Theorem 3.3 gives 0.99976 there, so it says nothing. The composite polynomial has 242 interior extrema and 241 of them reach the full error. That makes the worst case the typical case: on a flat Gaussian spectrum You's heuristic gets a 5× lower RMS error at T=5, and Polar Express wins on power-law spectra. The p(x)/x ≥ 0.236 stability floor in the paper holds at step 1 but drops to 0.115 at steps 2–3 for the coefficients that ship.</description>
+    </item>
+    <item>
       <title>MoBA, Audited: a Mean-Pooled Gate Needs L·m ≥ √B, the Stated Sparsity Ignores the Causal Triangle, and 16× Beats Its Own FLOP Ceiling</title>
       <link>https://mohakchugh.is-a.dev/blog/moba-mixture-of-block-attention-mean-pool-gate-sqrt-b-causal-sparsity-audit</link>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
