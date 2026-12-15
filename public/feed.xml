@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>DualPipe, Audited: The Bubble Formula Holds Only When B−W ≥ max(F, W), and the Unpaired Chunks Cost More Than the Bubble</title>
+      <link>https://mohakchugh.is-a.dev/blog/dualpipe-bidirectional-pipeline-bubble-formula-regime-exposed-comm-audit</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>I transcribed DualPipe's and DualPipeV's step() schedules from DeepSeek's reference code into a discrete-event replay. At F = W = B/2 it reproduces the published bubble (PP/2−1)(F&amp;B+B−3W) and the PP+1 activation peak exactly. Away from that point the formula holds only when the input-gradient backward is the longest chunk. Outside that regime it can be 2× too low, or even negative. More importantly, the bubble leaves out the 17–23 forward chunks per rank (at PP=16) that run with no backward partner and so expose their all-to-all. At a 1:1 compute-to-comm ratio and the minimum 32 micro-batches, that exposed comm takes 22.5% of the step against 13.9% for the bubble. The step reaches 95% efficiency only at about 350 micro-batches.</description>
+    </item>
+    <item>
       <title>Polar Express, Audited: Minimax Muon Polynomials Equioscillate 241 Times, the Super-Exponential Bound Is Vacuous at T=5, and the 0.236 Stability Floor Holds Only at Step 1</title>
       <link>https://mohakchugh.is-a.dev/blog/polar-express-minimax-muon-polynomials-equioscillation-vacuous-bound-stability-floor-audit</link>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
