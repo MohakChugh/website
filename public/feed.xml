@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Finite Scalar Quantization, Audited: The Reference Index Code Collapses 64,000 Codes to 1,275 in bf16, and '≈100% Usage' Survives Correlations That Cost 40% of Perplexity</title>
+      <link>https://mohakchugh.is-a.dev/blog/fsq-finite-scalar-quantization-bf16-index-collapse-usage-vs-perplexity-audit</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>FSQ replaces the VQ-VAE codebook with tanh-bounding and rounding. I ran the paper's appendix listing in numpy and torch. Its tan() shift, which should be atanh(), is harmless for every L ≥ 3: the 3rd-order Taylor terms are identical. L = 2 is broken in every variant of the design. The real hazard is codes_to_indexes. It runs in whatever dtype the activations use, and in bf16 it maps the 64,000-code [8,8,8,5,5,5] codebook onto 1,275 distinct indices. And 'codebook usage', the paper's headline metric, still reads 97% at an inter-channel correlation of 0.3, while perplexity has already fallen to 59% of the codebook.</description>
+    </item>
+    <item>
       <title>DualPipe, Audited: The Bubble Formula Holds Only When B−W ≥ max(F, W), and the Unpaired Chunks Cost More Than the Bubble</title>
       <link>https://mohakchugh.is-a.dev/blog/dualpipe-bidirectional-pipeline-bubble-formula-regime-exposed-comm-audit</link>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
