@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Quest, Audited: the Min/Max 'Upper Bound' Sits 16σ Above Every Score, Still Beats Mean-Pooling, and Its 7.03× Is 88% of an Exact 8× Ceiling</title>
+      <link>https://mohakchugh.is-a.dev/blog/quest-query-aware-kv-page-selection-min-max-bound-effective-dimension-audit</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Quest picks KV-cache pages for each decode step using an upper bound built from per-channel min/max keys. I checked the paper's memory arithmetic and simulated the bound. The 7.03× self-attention speedup at 32K tokens with a 2,048-token budget reaches 88% of an exact 8× memory ceiling. The §3.5 example only works if '4K pages' means 4K tokens, and the KV-size footnote multiplies out to 16 MiB. The two end-to-end figures together imply that 4-bit weights cut non-attention time by only 1.83×. The bound itself is vacuous: on isotropic keys it sits 15.9σ above the mean score and could prune 0 of 2,048 pages exactly. It still ranks pages better than mean-pooling, because what matters is how few channels carry the score: a needle reaches 90% recall at 10σ when the score is spread evenly over channels and at 5σ when it is concentrated, while mean-pooling needs 11–12σ either way. A randomized Hadamard rotation, as used in rotation-based KV quantization, takes part of that advantage away.</description>
+    </item>
+    <item>
       <title>Finite Scalar Quantization, Audited: The Reference Index Code Collapses 64,000 Codes to 1,275 in bf16, and '≈100% Usage' Survives Correlations That Cost 40% of Perplexity</title>
       <link>https://mohakchugh.is-a.dev/blog/fsq-finite-scalar-quantization-bf16-index-collapse-usage-vs-perplexity-audit</link>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
