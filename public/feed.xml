@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Dr. GRPO and DAPO, Audited: GRPO's 1/|o| Makes Truncated Rollouts Invisible to the Length Gradient, Parks the Policy at ~60% Truncation, and Std-Normalization Only Halves the Difficulty Penalty</title>
+      <link>https://mohakchugh.is-a.dev/blog/dr-grpo-dapo-length-normalization-truncation-invisible-fixed-point-audit</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Dr. GRPO (COLM 2025) and DAPO (2025) both blame GRPO's per-response 1/|o| loss normalization for runaway response length. I reduced the length decision to a single stop-logit and computed each estimator's fixed point. GRPO's stop-logit gradient collapses to Σ Âᵢ·stopᵢ/Lᵢ: truncated rollouts contribute nothing except through the group mean. It settles at 58–67% truncation for caps from 2K to 16K tokens and halves expected reward (0.27 vs 0.62). Dr. GRPO and DAPO's token-level loss land within 0–6% of the true optimum. DAPO's overlong filtering pushes the fixed point back to 18% truncation, and its soft punishment pulls it 19% below optimum. 'Difficulty bias' is real, but it flattens the weighting rather than inverting it: a 1-of-16 question still gets 48% of a 50/50 question's weight.</description>
+    </item>
+    <item>
       <title>Quest, Audited: the Min/Max 'Upper Bound' Sits 16σ Above Every Score, Still Beats Mean-Pooling, and Its 7.03× Is 88% of an Exact 8× Ceiling</title>
       <link>https://mohakchugh.is-a.dev/blog/quest-query-aware-kv-page-selection-min-max-bound-effective-dimension-audit</link>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
