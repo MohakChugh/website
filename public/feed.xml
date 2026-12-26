@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Reciprocating Locks, Audited: The 2× Unfairness Is the Steady State, the Schedule Isn't the Palindrome the Cache Argument Needs, and the NUMA Bonus Is Exactly Zero</title>
+      <link>https://mohakchugh.is-a.dev/blog/reciprocating-locks-palindromic-admission-2x-unfairness-numa-audit</link>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reciprocating Locks (PPoPP 2025) replace the MCS/CLH queue with a pop-stack: LIFO within a segment, FIFO between segments, constant-time acquire and release. The paper bounds long-term unfairness at 2×. I implemented Listing 1 on an Apple M3 Pro, and with 3–5 threads on an empty non-critical section the median window sits at 2.00×, with the same two threads losing for about 13 ms at a time. The paper's cache-residency argument assumes a true palindrome (ABCDE-EDCBA), but the lock emits ABCDEDCB. The two endpoint threads get half the admissions and also the coldest cache: 1.3% residency where FIFO keeps 10%. Under random thread placement, its NUMA migration rate equals FIFO's exactly. A 1-in-16 coin flip fixes the fairness almost for free; an always-on version of the same fix gets stuck at 1.5×.</description>
+    </item>
+    <item>
       <title>Dr. GRPO and DAPO, Audited: GRPO's 1/|o| Makes Truncated Rollouts Invisible to the Length Gradient, Parks the Policy at ~60% Truncation, and Std-Normalization Only Halves the Difficulty Penalty</title>
       <link>https://mohakchugh.is-a.dev/blog/dr-grpo-dapo-length-normalization-truncation-invisible-fixed-point-audit</link>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
