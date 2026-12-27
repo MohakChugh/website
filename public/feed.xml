@@ -13,6 +13,12 @@
       <description>A CMU paper shows LRU cache throughput falling as the hit ratio rises, because hits queue for the list's delink operation. I re-solved its queueing model exactly. The worst-case drop has a closed form, 1 − S_head/S_delink = 15.7%, so the effect depends on a 0.11 µs gap between two service times. On a real mutex-guarded LRU I measured hits costing 4% more than misses and saw a plateau, not a decline. The production cache the prototype builds on uses try_lock on hits, which took my benchmark from 1.04 to 17.3 Mops/s at a 100% hit ratio. That fix has a cost the throughput plot hides: under load, promotions starve and LRU decays into FIFO.</description>
     </item>
     <item>
+      <title>Local Rendezvous Hashing, Audited: Resizes Move 1.78× the Keys, and One Changed Line Fixes It</title>
+      <link>https://mohakchugh.is-a.dev/blog/local-rendezvous-hashing-fixed-arc-windows-resize-churn-weight-ceiling-audit</link>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Local Rendezvous Hashing runs a small rendezvous election among the next C nodes on a hash ring. Its balance claim reproduces, and so does zero excess churn on failures. But adding a node moves (C−1)/(C+1) extra keys per necessary one, 78% at C=8, and no node can ever get more than C times a light node's load, whatever its weight. Defining the window by distance instead of count takes the extra churn to exactly zero at equal balance. The 6× speed lead over multi-probe hashing is mostly a binary search.</description>
+    </item>
+    <item>
       <title>Probabilistic Consensus, Audited: Five Nodes Don't Give You Ten Nines When the Faulty Ones Pick Themselves</title>
       <link>https://mohakchugh.is-a.dev/blog/probabilistic-consensus-raft-nines-trigger-quorum-self-selection-audit</link>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
