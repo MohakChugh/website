@@ -13,6 +13,12 @@
       <description>A CMU paper shows LRU cache throughput falling as the hit ratio rises, because hits queue for the list's delink operation. I re-solved its queueing model exactly. The worst-case drop has a closed form, 1 − S_head/S_delink = 15.7%, so the effect depends on a 0.11 µs gap between two service times. On a real mutex-guarded LRU I measured hits costing 4% more than misses and saw a plateau, not a decline. The production cache the prototype builds on uses try_lock on hits, which took my benchmark from 1.04 to 17.3 Mops/s at a 100% hit ratio. That fix has a cost the throughput plot hides: under load, promotions starve and LRU decays into FIFO.</description>
     </item>
     <item>
+      <title>Probabilistic Consensus, Audited: Five Nodes Don't Give You Ten Nines When the Faulty Ones Pick Themselves</title>
+      <link>https://mohakchugh.is-a.dev/blog/probabilistic-consensus-raft-nines-trigger-quorum-self-selection-audit</link>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A HotOS '25 paper argues that consensus should be measured in nines, not in f. I recomputed it. Both tables reproduce. But its claim that a five-node view-change trigger gives ten nines yields 99.66% under the paper's own theorem, because faulty nodes choose themselves; the right number is 13. Nine nodes at 8% match three at 1% only near that one point, and a 1% common-cause share makes the nine-node cluster 2.8× worse. A ten-node persistence quorum loses committed data about once per 2,100 elections, not once per ten billion. The thesis survives, with smaller savings.</description>
+    </item>
+    <item>
       <title>Reciprocating Locks, Audited: The 2× Unfairness Is the Steady State, the Schedule Isn't the Palindrome the Cache Argument Needs, and the NUMA Bonus Is Exactly Zero</title>
       <link>https://mohakchugh.is-a.dev/blog/reciprocating-locks-palindromic-admission-2x-unfairness-numa-audit</link>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
