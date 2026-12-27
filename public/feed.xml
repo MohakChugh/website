@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Tiny Pointer Hash Tables, Audited: One-Byte Pointers Hold at 95% Load, and the 105% Space Figure Needs the Right Key Count</title>
+      <link>https://mohakchugh.is-a.dev/blog/tiny-pointer-hash-tables-one-byte-pointers-failure-cliff-power-of-two-space-audit</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tiny Pointer Hash Tables replace 8-byte chain pointers with one byte and can use less memory than the raw data. I worked out how often a one-byte pointer allocation fails under churn: about 1 in 10^29 inserts at 95% load, but 1 in 140 at 98%. The 105.4% space figure comes from a table sized just under a power of two. One key past it, the authors' library drops from 101.6% to 95.5%, and a small sizing change gets that back at the cost of slower lookups.</description>
+    </item>
+    <item>
       <title>Can a Higher Hit Ratio Hurt Throughput? Audited: The Drop Is Exactly 1 − S_head/S_delink, and One try_lock Removes It</title>
       <link>https://mohakchugh.is-a.dev/blog/cache-hit-ratio-hurts-throughput-lru-delink-bottleneck-try-lock-audit</link>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
