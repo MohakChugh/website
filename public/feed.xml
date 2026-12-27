@@ -19,6 +19,12 @@
       <description>A HotOS '25 paper argues that consensus should be measured in nines, not in f. I recomputed it. Both tables reproduce. But its claim that a five-node view-change trigger gives ten nines yields 99.66% under the paper's own theorem, because faulty nodes choose themselves; the right number is 13. Nine nodes at 8% match three at 1% only near that one point, and a 1% common-cause share makes the nine-node cluster 2.8× worse. A ten-node persistence quorum loses committed data about once per 2,100 elections, not once per ten billion. The thesis survives, with smaller savings.</description>
     </item>
     <item>
+      <title>The Fall of Robin Hood, Audited: Anti-Robin Hood Wins the Mean and Loses p99.9 by 5×</title>
+      <link>https://mohakchugh.is-a.dev/blog/quadratic-probing-robin-hood-vs-anti-robin-hood-mean-tail-cache-line-audit</link>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A July 2026 paper proves that, for smoothed quadratic probing, Robin Hood ordering costs Θ(ε^-1/2) per query while the reverse ordering costs Θ(log 1/ε). It has no experiments, so I ran them on ordinary triangular probing with 16.8M slots. The scaling shows up. But at 7/8 full the gap is 7% on the mean, while anti-Robin Hood's p99.9 is 47 probes against 9. Robin Hood also touches fewer cache lines until about 98% full, and it was faster in my timings. Both orderings come down to one integer comparison.</description>
+    </item>
+    <item>
       <title>Reciprocating Locks, Audited: The 2× Unfairness Is the Steady State, the Schedule Isn't the Palindrome the Cache Argument Needs, and the NUMA Bonus Is Exactly Zero</title>
       <link>https://mohakchugh.is-a.dev/blog/reciprocating-locks-palindromic-admission-2x-unfairness-numa-audit</link>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
