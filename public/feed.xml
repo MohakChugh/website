@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>ExpressLists: Near-Optimal Hash-Chain Proofs, If You Guess the Log's Size</title>
+      <link>https://mohakchugh.is-a.dev/blog/expresslist-two-pointer-hash-chain-capacity-guess-doubling-regimes-audit</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A December 2026 paper links any two entries of a 4-billion-entry hash chain in at most 41 hops, using two pointers per entry. The catch is that you must fix the log's maximum size in advance. I measured what a wrong guess costs: 16× too small turns 21 hops into 157, and too large loses to a simpler rule until about 4 million entries. Switching to a bigger design each time the log doubles removes the guess, for about five extra worst-case hops at the sizes I could check exactly.</description>
+    </item>
+    <item>
       <title>Tiny Pointer Hash Tables, Audited: One-Byte Pointers Hold at 95% Load, and the 105% Space Figure Needs the Right Key Count</title>
       <link>https://mohakchugh.is-a.dev/blog/tiny-pointer-hash-tables-one-byte-pointers-failure-cliff-power-of-two-space-audit</link>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
