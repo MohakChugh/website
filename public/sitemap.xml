@@ -23,6 +23,7 @@
   <url><loc>https://mohakchugh.is-a.dev/projects/fit-strong-90</loc><priority>0.6</priority></url>
   <url><loc>https://mohakchugh.is-a.dev/projects/connectus</loc><priority>0.6</priority></url>
   <url><loc>https://mohakchugh.is-a.dev/projects/flashread</loc><priority>0.6</priority></url>
+  <url><loc>https://mohakchugh.is-a.dev/blog/sliding-window-distinct-count-decayed-priority-sketch-stochastic-rounding-age-jitter-audit</loc><priority>0.7</priority></url>
   <url><loc>https://mohakchugh.is-a.dev/blog/expresslist-two-pointer-hash-chain-capacity-guess-doubling-regimes-audit</loc><priority>0.7</priority></url>
   <url><loc>https://mohakchugh.is-a.dev/blog/lru-hit-rate-variable-size-objects-che-approximation-residual-capacity-variance-audit</loc><priority>0.7</priority></url>
   <url><loc>https://mohakchugh.is-a.dev/blog/tiny-pointer-hash-tables-one-byte-pointers-failure-cliff-power-of-two-space-audit</loc><priority>0.7</priority></url>

@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Counting Distinct Users in the Last Hour: A New Sketch Forgets Where the Hour Ends</title>
+      <link>https://mohakchugh.is-a.dev/blog/sliding-window-distinct-count-decayed-priority-sketch-stochastic-rounding-age-jitter-audit</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A December 2026 paper counts distinct items over any sliding or decaying time window with one 18.5 KB sketch and no timestamps. The core idea holds up. The 10-bit compression has a problem the paper calls negligible: re-rounding ages on every update blurs a one-hour window by about 6 minutes, and a burst from 63 minutes ago can more than double the count. Rounding once instead fixes it, at the same size.</description>
+    </item>
+    <item>
       <title>ExpressLists: Near-Optimal Hash-Chain Proofs, If You Guess the Log's Size</title>
       <link>https://mohakchugh.is-a.dev/blog/expresslist-two-pointer-hash-chain-capacity-guess-doubling-regimes-audit</link>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
