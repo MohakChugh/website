@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>One Kind of Log Line Can Make Your Parser Quadratic. Here's an Exact Fix for Drain3</title>
+      <link>https://mohakchugh.is-a.dev/blog/drain3-log-parser-exploding-leaves-pigeonhole-index-eviction-template-churn-audit</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Drain groups log lines into templates, and it slows to a crawl when lines full of IDs slip past your masks. A December 2026 paper fixes this without changing the output, but not for Drain3's capped mode. I ported it to Drain3, found a second quadratic loop the fix doesn't touch, and made it work with eviction. On one real log, 404 million comparisons became 207 thousand.</description>
+    </item>
+    <item>
       <title>When Should an Agent Clear Old Tool Results? Mostly When the Cache Is Already Cold</title>
       <link>https://mohakchugh.is-a.dev/blog/agent-context-editing-prompt-cache-rent-or-buy-expiry-lookback-audit</link>
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
