@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>When Should an Agent Clear Old Tool Results? Mostly When the Cache Is Already Cold</title>
+      <link>https://mohakchugh.is-a.dev/blog/agent-context-editing-prompt-cache-rent-or-buy-expiry-lookback-audit</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Deleting stale tool results from an agent's context saves tokens but breaks the prompt cache. A December 2026 paper turns the timing into a rent-or-buy problem and lands within 7% of the best possible schedule. I reproduced it on 610 real coding sessions, then tested two things it leaves out. Cache expiry pushes its rule up to 33% off optimal until you add one check, and a 20-block lookback limit can turn a 6% saving into a 22% loss.</description>
+    </item>
+    <item>
       <title>Counting Distinct Users in the Last Hour: A New Sketch Forgets Where the Hour Ends</title>
       <link>https://mohakchugh.is-a.dev/blog/sliding-window-distinct-count-decayed-priority-sketch-stochastic-rounding-age-jitter-audit</link>
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
