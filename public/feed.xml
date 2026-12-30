@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://mohakchugh.is-a.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Exact Low-Temperature Sampling From Samples Alone, Until You Add a Timeout</title>
+      <link>https://mohakchugh.is-a.dev/blog/exact-low-temperature-sampling-collision-map-cftp-budget-cap-bias-audit</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A new ICLR 2027 paper samples exactly at temperature 1/k from a generator whose probabilities you can't see, using about 3,400 draws where rejection needs 2 million. I reproduced it, then added a budget cap: the output is no longer exact. A relabelling trick fixes that for about 1.1× to 2× the samples. Reading parallel results in completion order is a bigger problem, and it biased every method I tested.</description>
+    </item>
+    <item>
       <title>One Kind of Log Line Can Make Your Parser Quadratic. Here's an Exact Fix for Drain3</title>
       <link>https://mohakchugh.is-a.dev/blog/drain3-log-parser-exploding-leaves-pigeonhole-index-eviction-template-churn-audit</link>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
