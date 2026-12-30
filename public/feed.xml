@@ -13,6 +13,12 @@
       <description>Drain groups log lines into templates, and it slows to a crawl when lines full of IDs slip past your masks. A December 2026 paper fixes this without changing the output, but not for Drain3's capped mode. I ported it to Drain3, found a second quadratic loop the fix doesn't touch, and made it work with eviction. On one real log, 404 million comparisons became 207 thousand.</description>
     </item>
     <item>
+      <title>Printing Floats in SIMD: The Slow Path Is Mostly Exact Ties, and You Can Spot Them by Counting Zeros</title>
+      <link>https://mohakchugh.is-a.dev/blog/shortest-float-printing-simd-exact-ties-trailing-zeros-neon-audit</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A December 2026 paper picks the shortest decimal for several doubles at once, using only fused multiply-adds. Its weak spot is 32-bit floats stored as doubles, where up to 99.5% of numbers take the slow path. I ported the core step to NEON and found that those are all exact ties, which one integer mask test can settle. On the worst float data set, that step runs twice as fast.</description>
+    </item>
+    <item>
       <title>When Should an Agent Clear Old Tool Results? Mostly When the Cache Is Already Cold</title>
       <link>https://mohakchugh.is-a.dev/blog/agent-context-editing-prompt-cache-rent-or-buy-expiry-lookback-audit</link>
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
