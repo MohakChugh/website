@@ -13,6 +13,12 @@
       <description>Drain groups log lines into templates, and it slows to a crawl when lines full of IDs slip past your masks. A December 2026 paper fixes this without changing the output, but not for Drain3's capped mode. I ported it to Drain3, found a second quadratic loop the fix doesn't touch, and made it work with eviction. On one real log, 404 million comparisons became 207 thousand.</description>
     </item>
     <item>
+      <title>The Sketch That Always Answers Zero: Auditing a Resizable Frequency Counter</title>
+      <link>https://mohakchugh.is-a.dev/blog/resketch-resizable-frequency-sketch-always-zero-baseline-misra-gries-audit</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ReSketch, a SIGMOD 2027 paper, can grow, shrink, merge and split a frequency sketch. Most of its error scores sit near 1.0, which is what you get by always answering zero. I ran the authors' code: it holds 2.6× its stated memory, and a table based on a 1982 algorithm does the same operations with less error on the top 1% of keys.</description>
+    </item>
+    <item>
       <title>Printing Floats in SIMD: The Slow Path Is Mostly Exact Ties, and You Can Spot Them by Counting Zeros</title>
       <link>https://mohakchugh.is-a.dev/blog/shortest-float-printing-simd-exact-ties-trailing-zeros-neon-audit</link>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
